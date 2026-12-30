@@ -17,3 +17,15 @@ The [draft charter](CHARTER.md), website scope, technical architecture, Weave De
 ## Get involved
 
 Read [CONTRIBUTING](CONTRIBUTING.md), open a focused proposal, and discuss the idea with the community before committing substantial effort. Share only information suitable for a public repository; report sensitive matters privately to a trusted community leader.
+
+## First workstreams
+
+| Proposal | GitHub issue |
+| --- | --- |
+| Information architecture and page roadmap | [Community #1](https://github.com/TechBuddysCommunity/community/issues/1) |
+| Free technical stack and offline-first architecture | [Community #2](https://github.com/TechBuddysCommunity/community/issues/2) |
+| Weave design principles and component inventory | [Community #3](https://github.com/TechBuddysCommunity/community/issues/3) |
+| Charter, licensing and contributor rights | [Community #4](https://github.com/TechBuddysCommunity/community/issues/4) |
+
+Choose one unassigned proposal, comment before starting, and coordinate with maintainers. [Website engineering tasks](https://github.com/TechBuddysCommunity/website/issues) are separate. These workstreams are **proposals**, not adopted decisions. A merged document alone does not settle governance, roles, licensing or the technical stack. Public contributors can fork and propose changes without organization membership.
+

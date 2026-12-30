@@ -9,3 +9,11 @@
 7. Treat each other respectfully. Contact a trusted community leader privately for sensitive matters; formal reporting and governance channels remain to be agreed.
 
 Contributor permissions are granted only as needed. Public contributors can fork and propose changes without organization membership. Code/document licensing remains subject to community agreement; do not assume the documents are licensed for redistribution.
+
+## Proposal checklist
+
+- State the problem, decision needed, scope and at least one viable alternative.
+- Include effects on accessibility, privacy, maintenance and cost. Use free options unless the community approves spending.
+- Describe how members can review, amend or reject the proposal. Keep its status Draft until the agreed adoption process is complete.
+- Link one issue in a focused PR, include evidence, and request an independent review. Never include private community material or assets without permission.
+
